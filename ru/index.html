@@ -10,6 +10,7 @@
 <meta property="og:title" content="Новогодний квиз в Валенсии · 18 декабря, Hard Rock Cafe">
 <meta property="og:description" content="Можно прийти одному, команду соберём. 7 раундов, новогодний приз победителям, фото от фотографа. Билет 10 €.">
 <meta property="og:image" content="https://quizvalencia.com/img/g1.jpg">
+<script data-goatcounter="https://quizvalencia.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <link rel="alternate" hreflang="uk" href="https://quizvalencia.com/">
 <link rel="alternate" hreflang="ru" href="https://quizvalencia.com/ru/">
 <meta name="twitter:card" content="summary_large_image">
@@ -457,6 +458,18 @@ footer a{color:var(--lime)}
   });
   document.querySelectorAll('.ig-dm').forEach(x => x.addEventListener('click', () => track('contact', { channel: 'instagram' })));
 
+  /* cookie-free counter (GoatCounter): button clicks and reaching the booking block */
+  const gc = (name, title) => { try { window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: name, title: title || name, event: true }); } catch (e) {} };
+  const LNG = document.documentElement.lang === 'ru' ? 'ru' : 'ua';
+  document.querySelectorAll('.ig-dm').forEach(x => x.addEventListener('click', () => gc(`${LNG}-click-instagram${x.classList.contains('btn-ig') ? '' : '-host'}`)));
+  document.querySelectorAll('.tg-q').forEach(x => x.addEventListener('click', () => gc(`${LNG}-click-tg-${x.dataset.q}`)));
+  if (ask) ask.addEventListener('click', () => gc(`${LNG}-click-tg-host`));
+  document.querySelectorAll('a.btn[href="#tickets"]').forEach(x => x.addEventListener('click', () => gc(`${LNG}-click-book-btn`)));
+  const tk = document.getElementById('tickets');
+  if (tk && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { gc(`${LNG}-saw-booking`); io.disconnect(); } }, { threshold: .3 });
+    io.observe(tk);
+  }
   /* ---------- GA4 + Meta Pixel, loaded only after the visitor agrees ---------- */
   let analyticsOn = false;
   function track(name, extra = {}) {
