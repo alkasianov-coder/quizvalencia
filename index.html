@@ -213,6 +213,10 @@ footer a{color:var(--lime)}
  .seg label{padding:0 12px;flex:1 0 auto}
  .org-tx .btn,.v-tx .btn{white-space:normal;text-align:center;width:100%;padding:12px 20px}
 }
+.hero-cta{display:grid;gap:10px}.hero-cta .btn{width:100%}.hero-cta small{opacity:.7;font-size:13px;text-align:center}
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.1);transform:translateY(110%);transition:transform .25s}
+.sticky-cta.on{transform:none}.sticky-cta .btn{min-height:52px;font-size:15px;padding:0 12px}.sticky-cta .btn-ig{flex:1;min-width:0}.sticky-cta .btn-tg{flex:0 0 auto}
+@media(max-width:760px){.sticky-cta{display:flex}}
 @media(prefers-reduced-motion:reduce){#snow{display:none}html{scroll-behavior:auto}.mosaic img{transition:none}}
 /* cookie consent (shown only when GA4 or Meta Pixel IDs are set) */
 .cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:560px;margin:0 auto;background:#181818;border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:14px;color:var(--soft);box-shadow:0 12px 40px rgba(0,0,0,.5)}
@@ -258,10 +262,18 @@ footer a{color:var(--lime)}
         <li>Переможцям новорічний приз 🎁</li>
         <li>Фотограф на грі: фото всім безкоштовно 📸</li>
       </ul>
-      <a class="btn" href="#tickets">Забронювати місце</a>
+      <div class="hero-cta">
+        <a class="btn ig-dm btn-ig" data-pos="hero" href="https://ig.me/m/quizvalencia" target="_blank" rel="noopener">Написати в Instagram</a>
+        <a class="btn tg-q btn-tg" data-q="hi" data-pos="hero" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">Написати в Telegram</a>
+        <small>Відповідаємо швидко</small>
+      </div>
     </aside>
   </div>
 </header>
+<div class="sticky-cta" id="stickyCta">
+  <a class="btn ig-dm btn-ig" data-pos="sticky" href="https://ig.me/m/quizvalencia" target="_blank" rel="noopener">Написати в Instagram</a>
+  <a class="btn tg-q btn-tg" data-q="hi" data-pos="sticky" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">Telegram</a>
+</div>
 
 <section class="band" id="about" aria-labelledby="about-h">
   <div class="wrap">
@@ -552,6 +564,11 @@ footer a{color:var(--lime)}
   };
   tick();
 }
+</script>
+<script>
+(()=>{const b=document.getElementById('stickyCta'),h=document.querySelector('.hero-cta'),t=document.getElementById('tickets');let hv=true,tv=false;const u=()=>b.classList.toggle('on',!hv&&!tv);
+if('IntersectionObserver' in window){new IntersectionObserver(e=>{hv=e[0].isIntersecting;u()}).observe(h);new IntersectionObserver(e=>{tv=e[0].isIntersecting;u()}).observe(t);}
+const L=document.documentElement.lang==='ru'?'ru':'ua';document.querySelectorAll('[data-pos]').forEach(a=>a.addEventListener('click',()=>{try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:L+'-click-'+a.dataset.pos+'-'+(a.classList.contains('btn-ig')?'ig':'tg'),event:true})}catch(e){}}));})();
 </script>
 </body>
 </html>
