@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easy Quizzy Валенсія · Новорічний квіз 18 грудня</title>
+<meta name="description" content="Новорічний квіз Easy Quizzy у Валенсії: 18 грудня, 18:00, Hard Rock Cafe. Можна прийти самому, команду зберемо. Квиток 10 €.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://quizvalencia.com/">
+<meta property="og:title" content="Новорічний квіз у Валенсії · 18 грудня, Hard Rock Cafe">
+<meta property="og:description" content="Можна прийти самому, команду зберемо. 7 раундів, новорічний приз переможцям, фото від фотографа. Квиток 10 €.">
+<meta property="og:image" content="https://quizvalencia.com/img/g1.jpg">
+<script>try{if(!localStorage.getItem('qv_lang')&&/^ru\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''))location.replace('/ru/'+location.search+location.hash)}catch(e){}</script>
+<link rel="alternate" hreflang="uk" href="https://quizvalencia.com/">
+<link rel="alternate" hreflang="ru" href="https://quizvalencia.com/ru/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23c6ff3d'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='40' fill='%230a0a0a'%3EQ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a New Year night out, modern and confident
+   IDEA a night-club event poster: black, one electric lime, snow drifting
+   PICTURE a full-bleed photo of a Christmas game (host + players in Santa hats) under the giant title, date and venue in its quiet corner
+   COLOUR black ground, lime #c6ff3d dominant accent, white ink
+   TYPE Unbounded 800/900 display (wide, rounded, like the logo) + Manrope text
+   LAYOUT laptop: photo full-bleed, title + facts bottom-left, booking card bottom-right; phone: photo top, title, date row, button */
+:root{color-scheme:dark;--bg:#0a0a0a;--bg2:#111111;--panel:#181818;--line:rgba(255,255,255,.1);--lime:#c6ff3d;--ink:#f6f6f1;--soft:#a9a9a2}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Unbounded,Manrope,system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,50px)}
+h3{font-size:20px;font-weight:800;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
+.alt{background:var(--bg2)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:32px}
+.head p{color:var(--soft);max-width:26em}
+.lime{color:var(--lime)}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:24px;padding:12px max(5vw,16px);transition:background .2s}
+.nav.solid{background:rgba(10,10,10,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .logo{height:64px;width:auto;margin:-10px -8px}
+.nav ul{display:flex;gap:14px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{display:inline-block;padding:10px 6px;text-decoration:none;font-weight:700;font-size:15px;opacity:.8}
+.nav ul a:hover{opacity:1;color:var(--lime)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;border-radius:999px;background:var(--lime);color:#0a0a0a;font:800 17px Manrope,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s;white-space:nowrap}
+.btn:hover{box-shadow:0 0 0 6px rgba(198,255,61,.22),0 0 40px rgba(198,255,61,.35)}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn.sm{min-height:44px;padding:0 20px;font-size:15px}
+.btn.line{background:transparent;color:var(--ink);border:1.5px solid rgba(255,255,255,.35)}
+.btn.line:hover{border-color:var(--lime);color:var(--lime);box-shadow:none}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,900px);display:grid;align-items:end;padding:120px max(5vw,16px) clamp(36px,5vw,64px);overflow:hidden;isolation:isolate}
+.hero .ph{position:absolute;inset:0;z-index:-2;background:url(img/g1.jpg) center 35%/cover}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55) 0%,rgba(10,10,10,.15) 35%,rgba(10,10,10,.75) 68%,#0a0a0a 100%),linear-gradient(90deg,rgba(10,10,10,.7),transparent 70%)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:40px;align-items:end;max-width:1240px;margin:0 auto;width:100%}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--lime);color:var(--lime);border-radius:999px;padding:6px 14px;font-weight:800;font-size:14px;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime)}
+.hero h1{font-size:clamp(38px,6vw,88px);font-weight:900;letter-spacing:-.035em;line-height:.95}
+.hero h1 span{display:block;color:var(--lime)}
+.meta{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:30px}
+.meta div{display:grid}
+.meta b{font-family:Unbounded,sans-serif;font-size:clamp(20px,2.2vw,28px);font-weight:800;white-space:nowrap}
+.meta span{font-size:15px;color:var(--soft)}
+.book{background:rgba(20,20,20,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:24px;padding:26px;display:grid;gap:16px}
+.book .p{display:flex;align-items:baseline;gap:10px}
+.book .p b{font-family:Unbounded,sans-serif;font-size:56px;font-weight:900;line-height:1;color:var(--lime);letter-spacing:-.03em}
+.book .p span{color:var(--soft)}
+.book ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+.book li{display:flex;gap:10px;align-items:start}
+.book li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%230a0a0a' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.fact{background:var(--panel);border-radius:22px;padding:24px 22px;display:grid;gap:8px;align-content:start;border:1px solid var(--line)}
+.fact b{font-family:Unbounded,sans-serif;font-size:clamp(30px,3.4vw,44px);font-weight:900;line-height:1;letter-spacing:-.03em;color:var(--lime);white-space:nowrap}
+.fact span{font-size:16px;color:var(--soft)}
+
+/* mosaic */
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(140px,17vw,230px);gap:12px}
+.mosaic figure{margin:0;border-radius:18px;overflow:hidden;background:var(--panel)}
+.mosaic .big{grid-column:span 2;grid-row:span 2}
+.mosaic .wide{grid-column:span 2}
+.mosaic .full{grid-column:1/-1}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .5s;filter:saturate(.9)}
+.mosaic figure:hover img{transform:scale(1.04);filter:saturate(1.1)}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+
+/* come */
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.opt{background:var(--panel);border-radius:22px;padding:26px 24px;display:grid;gap:10px;align-content:start;border:1px solid var(--line)}
+.who{display:flex;gap:7px;height:66px;align-items:end;margin-bottom:8px}
+.who i{display:block;width:24px;border-radius:12px 12px 4px 4px;background:var(--lime);position:relative}
+.who i::before{content:"";position:absolute;left:3px;top:-21px;width:18px;height:18px;border-radius:50%;background:inherit}
+.who i.n{background:rgba(255,255,255,.16)}
+.opt p{color:var(--soft);font-size:16px}
+.opt.hl{background:var(--lime);color:#0a0a0a;border-color:var(--lime)}
+.opt.hl p{color:#2b3a08}
+.opt.hl .who i{background:#0a0a0a}
+.opt.hl .who i.n{background:rgba(10,10,10,.22)}
+
+/* reviews line */
+.rev{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 28px;align-items:center;margin-top:14px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px 26px}
+.rev .score{display:grid;gap:4px}
+.rev .score b{font-family:Unbounded,sans-serif;font-weight:900;font-size:clamp(30px,3.4vw,44px);line-height:1;color:var(--lime)}
+.rev .score a{color:var(--soft);font-size:15px}
+.rev .score a:hover{color:var(--ink)}
+.rev blockquote{margin:0;font-size:clamp(17px,1.6vw,20px);line-height:1.45;border-left:2px solid var(--lime);padding-left:20px}
+.rev cite{display:block;margin-top:6px;color:var(--soft);font-style:normal;font-size:14px}
+@media(max-width:640px){.rev{grid-template-columns:minmax(0,1fr)}}
+
+/* organizer */
+.org{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:clamp(16px,2vw,24px);overflow:hidden}
+.org img{width:100%;height:auto;aspect-ratio:1333/1720;object-fit:cover;object-position:50% 0;border-radius:20px;display:block}
+.org-tx{display:grid;gap:18px;padding:clamp(4px,2vw,24px) clamp(4px,2vw,24px) clamp(8px,2vw,24px) 0;justify-items:start}
+.org-tx .role{color:var(--lime);font-weight:800;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.org-tx h2{margin:0}
+.org-tx blockquote{margin:0;font-size:clamp(18px,1.8vw,22px);line-height:1.45;color:var(--ink);max-width:24em}
+@media(max-width:760px){.org{grid-template-columns:minmax(0,1fr)}.org-tx{padding:4px 8px 12px}}
+
+/* venue */
+.venue{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:stretch}
+.v-tx{display:grid;gap:22px;align-content:center;justify-items:start}
+.v-tx .role{color:var(--lime);font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.v-name{font-family:Unbounded,sans-serif;font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:-.02em;font-size:clamp(46px,5.6vw,84px);margin:0}
+.v-name span{display:block;color:var(--lime)}
+.v-addr{font-size:clamp(17px,1.6vw,20px);color:var(--soft);margin:0}
+.v-addr b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:99px;padding:9px 15px;font-weight:700;font-size:15px}
+.map{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:380px;background:#1a1a1a}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block;filter:invert(.92) hue-rotate(180deg) saturate(.6) contrast(.95)}
+@media(max-width:860px){.venue{grid-template-columns:minmax(0,1fr)}.map,.map iframe{min-height:300px}}
+
+/* faq */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 40px}
+.q{border-top:2px solid var(--lime);padding-top:18px;display:grid;gap:8px;align-content:start}
+.q p{color:var(--soft);font-size:16px}
+
+/* booking form */
+.reg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:16px;align-items:stretch}
+.tk{background:var(--lime);color:#0a0a0a;border-radius:24px;padding:clamp(24px,3.4vw,40px);display:grid;gap:18px;align-content:space-between;position:relative;overflow:hidden}
+.tk h3{font-size:clamp(24px,2.6vw,32px)}
+.tk .rows{display:grid;gap:12px}
+.tk .row{display:grid;grid-template-columns:5em minmax(0,1fr);gap:10px;border-bottom:1.5px dashed rgba(10,10,10,.28);padding-bottom:12px}
+.tk .row:last-child{border:0;padding:0}
+.tk .row span{font-size:15px;opacity:.7}
+.tk .row b{font-weight:800}
+.tk .row a{color:#0a0a0a}
+.tk .price{font-family:Unbounded,sans-serif;font-size:clamp(56px,7vw,84px);font-weight:900;line-height:.95;letter-spacing:-.03em}
+.tk .price small{display:block;font:700 16px Manrope,sans-serif;letter-spacing:0;opacity:.7;margin-top:6px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,36px);display:grid;gap:18px;align-content:start}
+label{display:grid;gap:8px;font-weight:700;font-size:15px}
+input[type=text],input[type=tel]{font:500 16px Manrope,sans-serif;color:var(--ink);background:#0d0d0d;border:1.5px solid rgba(255,255,255,.18);border-radius:14px;min-height:52px;padding:0 16px;width:100%}
+input:focus{outline:none;border-color:var(--lime)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;border:0;margin:0;padding:0}
+.seg legend{font-weight:700;font-size:15px;margin-bottom:8px;padding:0}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.18);cursor:pointer;font-weight:700;transition:all .15s}
+.seg input:checked+label{background:var(--lime);border-color:var(--lime);color:#0a0a0a}
+.seg input:focus-visible+label{outline:3px solid var(--lime);outline-offset:2px}
+.msg{font-size:15px;color:var(--soft);min-height:1.5em}
+.msg.err{color:#ff8a7a}
+.msg.ok{color:var(--lime)}
+form .btn{width:100%}
+.btn.btn-ig{background:linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5);color:#fff;min-height:62px;font-size:19px}
+.btn.btn-ig:hover{box-shadow:0 0 0 6px rgba(214,41,118,.25),0 0 40px rgba(214,41,118,.4)}
+.btn.btn-tg{background:#2aabee;color:#fff;min-height:62px;font-size:19px}
+.btn.btn-tg:hover{box-shadow:0 0 0 6px rgba(42,171,238,.25),0 0 40px rgba(42,171,238,.4)}
+.tg-opts{display:grid;gap:8px}
+.tg-opts .btn{white-space:normal;text-align:center;font-weight:700}
+
+
+footer{border-top:1px solid var(--line);padding:30px max(5vw,16px);display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between;font-size:15px;color:var(--soft)}
+footer img{height:38px;width:auto}
+footer a{color:var(--lime)}
+
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:30}
+
+@media(max-width:980px){
+ .hero .in{grid-template-columns:minmax(0,1fr)}
+ .book{max-width:520px}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .reg{grid-template-columns:minmax(0,1fr)}
+ .cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .nav ul{display:none}
+ .nav .btn{margin-left:auto}
+ .cols,.faq{grid-template-columns:minmax(0,1fr)}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}
+ .hero{min-height:auto;padding-top:300px}
+ .hero .ph{bottom:auto;height:440px}
+ .hero .ph::after{background:linear-gradient(180deg,rgba(10,10,10,.5) 0%,rgba(10,10,10,.1) 30%,rgba(10,10,10,.8) 75%,#0a0a0a 100%)}
+}
+@media(max-width:480px){
+ body{font-size:16px}
+ .meta{gap:14px 24px}
+ .book{padding:20px}
+ .fact{padding:18px 16px}
+ .hero h1{font-size:clamp(38px,11.4vw,52px)}
+ .seg{gap:6px}
+ .seg label{padding:0 12px;flex:1 0 auto}
+ .org-tx .btn,.v-tx .btn{white-space:normal;text-align:center;width:100%;padding:12px 20px}
+}
+@media(prefers-reduced-motion:reduce){#snow{display:none}html{scroll-behavior:auto}.mosaic img{transition:none}}
+/* cookie consent (shown only when GA4 or Meta Pixel IDs are set) */
+.cc{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:560px;margin:0 auto;background:#181818;border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:14px;color:var(--soft);box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.cc p{flex:1 1 260px}
+.cc button{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#f6f6f1;font:700 14px Manrope,system-ui,sans-serif;cursor:pointer}
+.lang{font-weight:800;font-size:14px;text-decoration:none;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 12px;line-height:1}
+.lang:hover{border-color:var(--lime);color:var(--lime)}
+@media(max-width:760px){.nav .lang{margin-left:auto}.nav .lang+.btn{margin-left:0}}
+.cc button.ok{background:var(--lime);border-color:var(--lime);color:#0a0a0a}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav" aria-label="Меню">
+  <a href="#top" aria-label="Easy Quizzy — на початок"><img class="logo" src="img/logo2.png" alt="Easy Quizzy"></a>
+  <ul>
+    <li><a href="#photos">Як це виглядає</a></li>
+    <li><a href="#come">Як прийти</a></li>
+    <li><a href="#place">Де</a></li>
+    <li><a href="#tickets">Квитки</a></li>
+  </ul>
+  <a class="lang" href="/ru/" data-lang="ru" hreflang="ru">RU</a>
+  <a class="btn sm" href="#tickets">Забронювати</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="ph" role="img" aria-label="Гравці в новорічних шапках на грі Easy Quizzy"></div>
+  <div class="in">
+    <div>
+      <h1>Новорічний <span>квіз</span></h1>
+      <div class="meta">
+        <div><b>18 грудня</b><span>п’ятниця</span></div>
+        <div><b>18:00</b><span>початок</span></div>
+        <div><b>Hard Rock Cafe</b><span>самий центр Валенсії</span></div>
+      </div>
+    </div>
+    <aside class="book">
+      <div class="p"><b>10 €</b><span>квиток з людини</span></div>
+      <ul>
+        <li>Можна прийти самому, команду зберемо</li>
+        <li>Команди по 4–8 людей</li>
+        <li>7 раундів на різні теми</li>
+        <li>Переможцям новорічний приз 🎁</li>
+        <li>Фотограф на грі: фото всім безкоштовно 📸</li>
+      </ul>
+      <a class="btn" href="#tickets">Забронювати місце</a>
+    </aside>
+  </div>
+</header>
+
+<section class="band" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="about-h">Відомий формат, <span class="lime">тепер у Валенсії</span></h2>
+      <p>Easy Quizzy — квіз з України, у який уже грають тисячі людей.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>10</b><span>міст у 6 країнах грають в Easy Quizzy</span></div>
+      <div class="fact"><b>4–8</b><span>людей у команді — приходьте самі або компанією</span></div>
+      <div class="fact"><b>🎁</b><span>новорічний приз команді-переможниці</span></div>
+      <div class="fact"><b>7</b><span>раундів: кіно, музика, картинки, логіка</span></div>
+    </div>
+    <div class="rev">
+      <div class="score"><b>100%</b><a href="https://www.facebook.com/loungegame/reviews" target="_blank" rel="noopener">рекомендують · 46 відгуків на Facebook ↗</a></div>
+      <blockquote>«Любимый квиз) Спасибо за классные вопросы и атмосферу.»<cite>Ганна Г., відгук на Facebook</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="photos">
+  <div class="wrap">
+    <div class="head">
+      <h2>Як це <span class="lime">виглядає</span></h2>
+      <p>Ведучий, екрани, команди за столами і багато сміху.</p>
+    </div>
+    <div class="mosaic">
+      <figure class="big"><img src="img/fun-xmas.jpg" alt="Команда-переможниця в новорічних шапках з кубком" loading="lazy"></figure>
+      <figure><img src="img/fun-laugh.jpg" alt="Гравці сміються за столом" loading="lazy"></figure>
+      <figure><img src="img/fun-toast.jpg" alt="Команда цокається келихами" loading="lazy"></figure>
+      <figure class="wide"><img src="img/fun-five.jpg" alt="Гравці дають одне одному п’ять" loading="lazy"></figure>
+      <figure class="full"><img src="img/g3.jpg" alt="Команда в новорічних шапках за столом" loading="lazy"></figure>
+    </div>
+    <p class="note">Фото з ігор Easy Quizzy в Україні.</p>
+  </div>
+</section>
+
+<section class="band alt" id="come">
+  <div class="wrap">
+    <div class="head">
+      <h2>Без команди? <span class="lime">Не проблема</span></h2>
+      <p>Хто прийде сам, тих ми об’єднаємо в команди по 4–8 людей.</p>
+    </div>
+    <div class="cols">
+      <div class="opt hl"><div class="who" aria-hidden="true"><i style="height:38px"></i><i class="n" style="height:32px"></i><i class="n" style="height:40px"></i><i class="n" style="height:34px"></i><i class="n" style="height:37px"></i></div><h3>Сам</h3><p>Приходьте, а команду і нових знайомих ми знайдемо.</p></div>
+      <div class="opt"><div class="who" aria-hidden="true"><i style="height:38px"></i><i style="height:32px"></i><i class="n" style="height:40px"></i><i class="n" style="height:34px"></i></div><h3>Удвох чи втрьох</h3><p>Команда — 4–8 людей. Доповнимо вас гравцями до повної команди.</p></div>
+      <div class="opt"><div class="who" aria-hidden="true"><i style="height:38px"></i><i style="height:32px"></i><i style="height:40px"></i><i style="height:34px"></i><i style="height:37px"></i><i style="height:33px"></i></div><h3>Компанією</h3><p>Друзі, колеги, сім’я. Великою командою ще веселіше.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="place" aria-labelledby="place-h">
+  <div class="wrap venue">
+    <div class="v-tx">
+      <span class="role">Місце</span>
+      <h2 class="v-name" id="place-h">Hard Rock Cafe <span>Valencia</span></h2>
+      <p class="v-addr"><b>Самий центр міста</b>, біля площі Ajuntament.<br>Av. del Marqués de Sotelo, 6</p>
+      <div class="chips"><span>🎸 Рок-атмосфера</span><span>🍔 Бургери й коктейлі</span><span>🚇 Поруч метро Xàtiva</span></div>
+      <a class="btn" href="https://maps.google.com/?q=Hard+Rock+Cafe+Valencia+Avenida+del+Marqu%C3%A9s+de+Sotelo+6" target="_blank" rel="noopener">Прокласти маршрут</a>
+    </div>
+    <div class="map"><iframe title="Hard Rock Cafe Valencia на карті" src="https://maps.google.com/maps?q=Hard%20Rock%20Cafe%20Valencia%2C%20Av.%20del%20Marqu%C3%A9s%20de%20Sotelo%206&amp;z=16&amp;hl=uk&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+</section>
+
+<section class="band alt" aria-label="Часті питання">
+  <div class="wrap faq">
+    <div class="q"><h3>Що таке квіз? Я вперше</h3><p>Командна гра-вікторина в барі. Ведучий показує питання на екрані, ваша команда радиться і записує відповідь. 7 раундів: кіно, музика, картинки, логіка. Найбільше балів — ви переможці й забираєте новорічний приз.</p></div>
+    <div class="q"><h3>Я не ерудит. Впораюсь?</h3><p>Так. Тут важливі логіка, уважність і почуття гумору, а не енциклопедія.</p></div>
+    <div class="q"><h3>А їжа й напої?</h3><p>Замовляєте з меню Hard Rock Cafe прямо під час гри.</p></div>
+    <div class="q"><h3>Як оплатити?</h3><p>10 € з людини — заздалегідь або на місці, при вході. Як оплатити заздалегідь, підкаже Альона після бронювання.</p></div>
+  </div>
+</section>
+
+<section class="band" id="host" aria-labelledby="host-h">
+  <div class="wrap">
+    <div class="org">
+      <img src="img/alena4.jpg" alt="Альона Касьянова, організаторка квізу" loading="lazy" width="1086" height="1400">
+      <div class="org-tx">
+        <span class="role">Організаторка Easy Quizzy у Валенсії</span>
+        <h2 id="host-h">Альона <span class="lime">Касьянова</span></h2>
+        <blockquote>«Пишіть мені з будь-яких питань»</blockquote>
+        <a class="btn" id="tgAsk" href="https://t.me/Alena_Kasianova?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%21%20%D0%A6%D1%96%D0%BA%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%BE%D0%B2%D0%BE%D1%80%D1%96%D1%87%D0%BD%D0%B8%D0%B9%20%D0%BA%D0%B2%D1%96%D0%B7%2018%20%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D1%8F%20%D0%B2%20Hard%20Rock%20Cafe." target="_blank" rel="noopener">Написати Альоні в Telegram</a>
+        <a class="btn line ig-dm" href="https://ig.me/m/quizvalencia" target="_blank" rel="noopener" style="margin-top:12px">Написати в Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="tickets">
+  <div class="wrap">
+    <div class="head"><h2>Забронювати <span class="lime">місце</span></h2><p>Оберіть, скільки вас, і натисніть кнопку. Відкриється Telegram з готовим повідомленням — просто надішліть його. Зал один, тож краще не відкладати.</p></div>
+    <div class="reg">
+      <div class="tk">
+        <h3>Easy Quizzy · Новорічний квіз</h3>
+        <div class="rows">
+          <div class="row"><span>Коли</span><b>18 грудня, п’ятниця, 18:00</b></div>
+          <div class="row"><span>Де</span><b>Hard Rock Cafe Valencia<br><a href="https://maps.google.com/?q=Hard+Rock+Cafe+Valencia+Avenida+del+Marqu%C3%A9s+de+Sotelo+6" target="_blank" rel="noopener">Av. del Marqués de Sotelo, 6</a></b></div>
+          <div class="row"><span>Оплата</span><b>Заздалегідь або на місці</b></div>
+        </div>
+        <div class="price">10&nbsp;€<small>за одного гравця</small></div>
+      </div>
+      <form id="form" novalidate>
+        <a class="btn ig-dm btn-ig" href="https://ig.me/m/quizvalencia" target="_blank" rel="noopener">Написати в Instagram</a>
+        <a class="btn tg-q btn-tg" data-q="hi" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">Написати в Telegram</a>
+        <p style="margin:6px 0 0;font-size:15px;color:var(--soft)">Або одразу оберіть варіант — повідомлення в Telegram буде готове:</p>
+        <div class="tg-opts">
+          <a class="btn sm line tg-q" data-q="solo" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">🙋 Я прийду сам(а)</a>
+          <a class="btn sm line tg-q" data-q="pair" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">👫 Нас 2–3, додайте до команди</a>
+          <a class="btn sm line tg-q" data-q="team" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">👥 У нас команда 4+ людей</a>
+          <a class="btn sm line tg-q" data-q="ask" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">💬 Є питання про квіз</a>
+        </div>
+        <p class="msg" id="msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="img/logo2.png" alt="Easy Quizzy">
+  <span>Easy Quizzy Валенсія · 2026<br>Hard Rock Cafe Valencia, Av. del Marqués de Sotelo, 6, 46002 València · <a href="https://maps.google.com/?q=Hard+Rock+Cafe+Valencia+Avenida+del+Marqu%C3%A9s+de+Sotelo+6" target="_blank" rel="noopener">Google Maps</a></span>
+  <span>Контакти: <a href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">Telegram @Alena_Kasianova</a> · <a href="https://instagram.com/quizvalencia" target="_blank" rel="noopener">Instagram</a> · <a href="privacy.html">Політика конфіденційності</a></span>
+  <span>Офіційна франшиза <a href="https://easyquizzy.com.ua" target="_blank" rel="noopener">easyquizzy.com.ua</a></span>
+</footer>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+<script>
+{
+  /* Telegram username that receives bookings, without @ */
+  const TG_USER = 'Alena_Kasianova';
+
+  /* ---------- analytics IDs: leave empty until the accounts exist ---------- */
+  const GA_ID = '';     /* Google Analytics 4, e.g. 'G-XXXXXXX' */
+  const PIXEL_ID = '2061438651896899';  /* Meta Pixel, e.g. '1234567890' */
+
+  /* ---------- where did the visitor come from ----------
+     Saved in the browser for 90 days, so a booking made days later still
+     carries the source. first = first visit ever, last = latest tagged visit. */
+  const SRC = (() => {
+    const KEY = 'qv_src', DAYS = 90, now = Date.now();
+    let st = {};
+    try { st = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+    if (st.t && now - st.t > DAYS * 864e5) st = {};
+    const q = new URLSearchParams(location.search);
+    const utm = {};
+    ['source', 'medium', 'campaign', 'content'].forEach(k => { const v = q.get('utm_' + k); if (v) utm[k] = v.toLowerCase().slice(0, 60); });
+    let touch = null;
+    if (utm.source) touch = utm;
+    else {
+      const r = document.referrer && !document.referrer.includes(location.hostname) ? document.referrer : '';
+      const map = [['instagram', 'instagram'], ['facebook', 'facebook'], ['fb.', 'facebook'], ['t.me', 'telegram'], ['telegram', 'telegram'], ['google', 'google']];
+      const hit = r && map.find(([needle]) => r.includes(needle));
+      if (hit) touch = { source: hit[1], medium: 'referral' };
+    }
+    if (touch) {
+      touch.landing = location.href.slice(0, 300); touch.at = new Date().toISOString().slice(0, 10);
+      if (!st.first) st.first = touch;
+      st.last = touch;
+    }
+    st.t = now;
+    try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {}
+    /* tidy the address bar: hide the utm_ tail once it is saved */
+    if (utm.source && history.replaceState) {
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(k => q.delete(k));
+      history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
+    }
+    const short = { telegram: 'tg', instagram: 'ig', facebook: 'fb', google: 'google' };
+    const label = x => x ? (short[x.source] || x.source) + (x.content ? '-' + x.content : (x.medium === 'paid' && x.campaign ? '-' + x.campaign : '')) : 'site';
+    return {
+      data: st,
+      code() {
+        const l = label(st.last), f = label(st.first);
+        return st.first && f !== l ? `${l} (1: ${f})` : l;
+      }
+    };
+  })();
+
+  /* Alena's button carries the same code */
+  const ask = document.getElementById('tgAsk');
+  if (ask) {
+    const t = 'Добрий день! Цікавить новорічний квіз 18 грудня в Hard Rock Cafe.';
+    ask.href = `https://t.me/${TG_USER}?text=${encodeURIComponent(t)}`;
+    ask.addEventListener('click', () => track('contact'));
+  }
+  const TGQ = {
+    hi: 'Вітаю! Цікавить квіз 18 грудня.',
+    solo: 'Вітаю! Хочу забронювати місце на квіз 18 грудня, я прийду сам(а).',
+    pair: 'Вітаю! Нас 2–3, хочемо на квіз 18 грудня — додайте нас до команди.',
+    team: 'Вітаю! Хочемо забронювати місця на квіз 18 грудня, у нас команда 4+ людей.',
+    ask: 'Вітаю! Є питання про квіз 18 грудня.'
+  };
+  document.querySelectorAll('.tg-q').forEach(x => {
+    const t = TGQ[x.dataset.q];
+    x.href = `https://t.me/${TG_USER}?text=${encodeURIComponent(t)}`;
+    x.addEventListener('click', () => track((x.dataset.q === 'ask' || x.dataset.q === 'hi') ? 'contact' : 'lead', { size: x.dataset.q }));
+  });
+  document.querySelectorAll('.ig-dm').forEach(x => x.addEventListener('click', () => track('contact', { channel: 'instagram' })));
+
+  /* ---------- GA4 + Meta Pixel, loaded only after the visitor agrees ---------- */
+  let analyticsOn = false;
+  function track(name, extra = {}) {
+    if (!analyticsOn) return;
+    const s = SRC.data.last || {};
+    const p = Object.assign({ src_code: SRC.code(), utm_source: s.source || '', utm_content: s.content || '' }, extra);
+    if (GA_ID && window.gtag) gtag('event', name === 'lead' ? 'generate_lead' : 'contact', p);
+    if (PIXEL_ID && window.fbq) fbq('track', name === 'lead' ? 'Lead' : 'Contact', p);
+  }
+  function loadAnalytics() {
+    analyticsOn = true;
+    const landing = (SRC.data.last && SRC.data.last.landing) || location.href;
+    if (GA_ID) {
+      const g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(g);
+      window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', GA_ID, { page_location: landing });
+    }
+    if (PIXEL_ID) {
+      !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s) }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', PIXEL_ID); fbq('track', 'PageView');
+    }
+  }
+  if (GA_ID || PIXEL_ID) {
+    const choice = localStorage.getItem('qv_cc');
+    if (choice === 'yes') loadAnalytics();
+    else if (!choice) {
+      const cc = document.createElement('div'); cc.className = 'cc'; cc.setAttribute('role', 'dialog'); cc.setAttribute('aria-label', 'Файли cookie');
+      cc.innerHTML = '<p>Ми використовуємо cookie для статистики та реклами, щоб розуміти, звідки приходять гравці. <a href="privacy.html" style="color:#c6ff3d">Детальніше</a></p><button type="button">Лише необхідні</button><button type="button" class="ok">Прийняти</button>';
+      document.body.appendChild(cc);
+      const [no, yes] = cc.querySelectorAll('button');
+      no.onclick = () => { localStorage.setItem('qv_cc', 'no'); cc.remove(); };
+      yes.onclick = () => { localStorage.setItem('qv_cc', 'yes'); cc.remove(); loadAnalytics(); };
+    }
+  }
+
+  document.querySelectorAll('.lang').forEach(x => x.addEventListener('click', () => { try { localStorage.setItem('qv_lang', x.dataset.lang); } catch (e) {} }));
+  /* nav background after scrolling past the top */
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('solid', scrollY > 40);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+
+  /* booking → Telegram message */
+  const form = document.getElementById('form'), msg = document.getElementById('msg');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(form);
+    const team = (f.get('team') || '').trim(), size = f.get('size');
+    const text = 'Вітаю! Хочу забронювати місце на новорічний квіз 18 грудня в Hard Rock Cafe.\n'
+      + (size === 'solo' ? 'Я буду сам(а), додайте мене до команди.' : `Нас буде: ${size}`)
+      + (team ? `\nКоманда: ${team}` : '')
+      ;
+    if (!TG_USER) { msg.className = 'msg err'; msg.textContent = 'Бронювання через Telegram скоро запрацює.'; return; }
+    const url = `https://t.me/${TG_USER}?text=${encodeURIComponent(text)}`;
+    const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove();
+    track('lead', { size, team: team ? 1 : 0 });
+    msg.className = 'msg ok'; msg.textContent = 'Відкриваємо Telegram. Натисніть «Надіслати» в чаті, щоб заявка дійшла до нас.';
+  });
+
+  /* light snowfall */
+  const cv = document.getElementById('snow'), cx = cv.getContext('2d');
+  let flakes = [], SW = 0, SH = 0, seed = 7;
+  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const size = () => {
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    SW = innerWidth; SH = innerHeight; cv.width = SW * dpr; cv.height = SH * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    flakes = Array.from({ length: Math.round(Math.min(70, SW / 18)) }, () => ({ x: rnd() * SW, y: rnd() * SH, r: .8 + rnd() * 2, v: .25 + rnd() * .6, w: rnd() * 6.28 }));
+  };
+  size(); addEventListener('resize', size);
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const tick = () => {
+    cx.clearRect(0, 0, SW, SH); cx.fillStyle = 'rgba(255,255,255,.6)';
+    for (const fl of flakes) {
+      fl.y += fl.v; fl.w += .01; fl.x += Math.sin(fl.w) * .3;
+      if (fl.y > SH + 4) { fl.y = -4; fl.x = rnd() * SW; }
+      cx.beginPath(); cx.arc(fl.x, fl.y, fl.r, 0, 6.283); cx.fill();
+    }
+    if (!still) requestAnimationFrame(tick);
+  };
+  tick();
+}
+</script>
+</body>
+</html>
