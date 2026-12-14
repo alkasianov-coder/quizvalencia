@@ -213,6 +213,7 @@ footer a{color:var(--lime)}
  .org-tx .btn,.v-tx .btn{white-space:normal;text-align:center;width:100%;padding:12px 20px}
 }
 .hero-cta{display:grid;gap:10px}.hero-cta .btn{width:100%}.hero-cta small{opacity:.7;font-size:13px;text-align:center}
+.btn.btn-wa{background:#1faa53;color:#fff;min-height:62px;font-size:19px}.btn.btn-wa:hover{box-shadow:0 0 0 6px rgba(37,211,102,.25),0 0 40px rgba(37,211,102,.4)}.sticky-cta .btn-wa{flex:1;min-height:52px;font-size:15px}.ch-sw{display:inline-flex;width:max-content;justify-self:start;gap:4px;margin:10px 0 4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.08)}.ch-sw button{border:0;border-radius:999px;padding:8px 18px;font:inherit;font-size:15px;font-weight:700;color:var(--soft);background:transparent;cursor:pointer}.ch-sw button.on[data-ch=tg]{background:#2aabee;color:#fff}.ch-sw button.on[data-ch=wa]{background:#1faa53;color:#fff}
 .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.1);transform:translateY(110%);transition:transform .25s}
 .sticky-cta.on{transform:none}.sticky-cta .btn{min-height:52px;font-size:15px;padding:0 12px}.sticky-cta .btn-ig{flex:1;min-width:0}.sticky-cta .btn-tg{flex:1}.sticky-cta .btn-tg{flex:1}
 @media(max-width:760px){.sticky-cta{display:flex}}
@@ -269,13 +270,15 @@ footer a{color:var(--lime)}
       </ul>
       <div class="hero-cta">
         <a class="btn tg-q btn-tg" data-q="hi" data-pos="hero" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="btn wa-q btn-wa" data-q="hi" data-pos="hero" href="https://wa.me/380934418680" target="_blank" rel="noopener">Написать в WhatsApp</a>
         <small>Отвечаем быстро</small>
       </div>
     </aside>
   </div>
 </header>
 <div class="sticky-cta" id="stickyCta">
-  <a class="btn tg-q btn-tg" data-q="hi" data-pos="sticky" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">Написать в Telegram</a>
+  <a class="btn tg-q btn-tg" data-q="hi" data-pos="sticky" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">Telegram</a>
+  <a class="btn wa-q btn-wa" data-q="hi" data-pos="sticky" href="https://wa.me/380934418680" target="_blank" rel="noopener">WhatsApp</a>
 </div>
 
 <section class="band" id="about" aria-labelledby="about-h">
@@ -359,6 +362,7 @@ footer a{color:var(--lime)}
         <h2 id="host-h">Алёна <span class="lime">Касьянова</span></h2>
         <blockquote>«Пишите мне по любым вопросам»</blockquote>
         <a class="btn" id="tgAsk" href="https://t.me/Alena_Kasianova?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%21%20%D0%A6%D1%96%D0%BA%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%BD%D0%BE%D0%B2%D0%BE%D1%80%D1%96%D1%87%D0%BD%D0%B8%D0%B9%20%D0%BA%D0%B2%D1%96%D0%B7%2018%20%D0%B3%D1%80%D1%83%D0%B4%D0%BD%D1%8F%20%D0%B2%20Hard%20Rock%20Cafe." target="_blank" rel="noopener">Написать Алёне в Telegram</a>
+        <a class="btn btn-wa" id="waAsk" href="https://wa.me/380934418680" target="_blank" rel="noopener" style="margin-top:10px">Написать Алёне в WhatsApp</a>
       </div>
     </div>
   </div>
@@ -366,7 +370,7 @@ footer a{color:var(--lime)}
 
 <section class="band" id="tickets">
   <div class="wrap">
-    <div class="head"><h2>Забронировать <span class="lime">место</span></h2><p>Напишите нам в Instagram или Telegram — или выберите готовый вариант, и сообщение в Telegram уже будет набрано. Зал один, так что лучше не откладывать.</p></div>
+    <div class="head"><h2>Забронировать <span class="lime">место</span></h2><p>Напишите нам в Telegram или WhatsApp — или выберите готовый вариант, и сообщение уже будет набрано. Зал один, так что лучше не откладывать.</p></div>
     <div class="reg">
       <div class="tk">
         <h3>Easy Quizzy · Новогодний квиз</h3>
@@ -379,7 +383,9 @@ footer a{color:var(--lime)}
       </div>
       <form id="form" novalidate>
         <a class="btn tg-q btn-tg" data-q="hi" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">Написать в Telegram</a>
-        <p style="margin:6px 0 0;font-size:15px;color:var(--soft)">Или сразу выберите вариант — сообщение в Telegram будет готово:</p>
+        <a class="btn wa-q btn-wa" data-q="hi" href="https://wa.me/380934418680" target="_blank" rel="noopener" style="margin-top:10px">Написать в WhatsApp</a>
+        <p style="margin:6px 0 0;font-size:15px;color:var(--soft)">Или сразу выберите вариант — сообщение будет готово. Куда написать:</p>
+        <div class="ch-sw" role="group"><button type="button" class="on" data-ch="tg">Telegram</button><button type="button" data-ch="wa">WhatsApp</button></div>
         <div class="tg-opts">
           <a class="btn sm line tg-q" data-q="solo" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">🙋 Я приду один / одна</a>
           <a class="btn sm line tg-q" data-q="pair" href="https://t.me/Alena_Kasianova" target="_blank" rel="noopener">👫 Нас 2–3, добавьте в команду</a>
@@ -476,8 +482,24 @@ footer a{color:var(--lime)}
   const gc = (name, title) => { try { window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: name, title: title || name, event: true }); } catch (e) {} };
   const LNG = document.documentElement.lang === 'ru' ? 'ru' : 'ua';
   document.querySelectorAll('.ig-dm').forEach(x => x.addEventListener('click', () => gc(`${LNG}-click-instagram${x.classList.contains('btn-ig') ? '' : '-host'}`)));
-  document.querySelectorAll('.tg-q').forEach(x => x.addEventListener('click', () => gc(`${LNG}-click-tg-${x.dataset.q}`)));
+  document.querySelectorAll('.tg-q').forEach(x => x.addEventListener('click', () => gc(`${LNG}-click-${x.dataset.ch || 'tg'}-${x.dataset.q}`)));
   if (ask) ask.addEventListener('click', () => gc(`${LNG}-click-tg-host`));
+
+  /* WhatsApp: same ready-made texts as Telegram */
+  const WA_NUM = '380934418680';
+  const waUrl = t => `https://wa.me/${WA_NUM}?text=${encodeURIComponent(t)}`;
+  document.querySelectorAll('.wa-q').forEach(x => {
+    x.href = waUrl(TGQ[x.dataset.q]);
+    x.addEventListener('click', () => { track('contact', { channel: 'whatsapp' }); if (!x.dataset.pos) gc(`${LNG}-click-wa-main`); });
+  });
+  const waAsk = document.getElementById('waAsk');
+  if (waAsk) { waAsk.href = waUrl(ask ? decodeURIComponent((ask.href.split('text=')[1]||'')) : TGQ.hi); waAsk.addEventListener('click', () => gc(`${LNG}-click-wa-host`)); }
+  /* channel switch for the quick options */
+  document.querySelectorAll('.ch-sw button').forEach(b => b.addEventListener('click', () => {
+    const ch = b.dataset.ch;
+    document.querySelectorAll('.ch-sw button').forEach(o => o.classList.toggle('on', o === b));
+    document.querySelectorAll('.tg-opts .tg-q').forEach(x => { const t = TGQ[x.dataset.q]; x.dataset.ch = ch; x.href = ch === 'wa' ? waUrl(t) : `https://t.me/${TG_USER}?text=${encodeURIComponent(t)}`; });
+  }));
   document.querySelectorAll('a.btn[href="#tickets"]').forEach(x => x.addEventListener('click', () => gc(`${LNG}-click-book-btn`)));
   const tk = document.getElementById('tickets');
   if (tk && 'IntersectionObserver' in window) {
@@ -569,7 +591,7 @@ footer a{color:var(--lime)}
 <script>
 (()=>{const b=document.getElementById('stickyCta'),h=document.querySelector('.hero-cta'),t=document.getElementById('tickets');let hv=true,tv=false;const u=()=>b.classList.toggle('on',!hv&&!tv);
 if('IntersectionObserver' in window){new IntersectionObserver(e=>{hv=e[0].isIntersecting;u()}).observe(h);new IntersectionObserver(e=>{tv=e[0].isIntersecting;u()}).observe(t);}
-const L=document.documentElement.lang==='ru'?'ru':'ua';document.querySelectorAll('[data-pos]').forEach(a=>a.addEventListener('click',()=>{try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:L+'-click-'+a.dataset.pos+'-'+(a.classList.contains('btn-ig')?'ig':'tg'),event:true})}catch(e){}}));})();
+const L=document.documentElement.lang==='ru'?'ru':'ua';document.querySelectorAll('[data-pos]').forEach(a=>a.addEventListener('click',()=>{try{window.goatcounter&&goatcounter.count&&goatcounter.count({path:L+'-click-'+a.dataset.pos+'-'+(a.classList.contains('btn-wa')?'wa':a.classList.contains('btn-ig')?'ig':'tg'),event:true})}catch(e){}}));})();
 </script>
 </body>
 </html>
